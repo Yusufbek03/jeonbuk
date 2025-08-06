@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>JEONBUK KOREYS TILI MAKTABI - Koreys tili maktabi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="description" content="JEONBUK KOREYS TILI MAKTABI - Koreys tilini sifrdan o'rgatish maktabi. TOPIK 1 va TOPIK 2 tayyorlash kurslari">
+  <meta name="keywords" content="koreys tili, koreyskiy yazik, TOPIK, Soulte Hangugo, JEONBUK, maktab">
+  <meta name="author" content="JEONBUK KOREYS TILI MAKTABI">
+  <meta name="theme-color" content="#257cff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <div class="logo">
+        <div class="logo-img">
+          <img src="логотип.png" alt="JEONBUK KTM" class="logo-image">
+        </div>
+        <span>JEONBUK <span class="logo-highlight">KTM</span></span>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="menu">
+        <li><a href="#about" data-translate="nav.about">Biz haqimizda</a></li>
+        <li><a href="#teachers" data-translate="nav.teachers">Ustozlar</a></li>
+        <li class="dropdown">
+          <a href="#courses" data-translate="nav.courses">Kurslar</a>
+          <ul>
+            <li><a href="#topik1" data-translate="nav.topik1">TOPIK 1</a></li>
+            <li><a href="#topik2" data-translate="nav.topik2">TOPIK 2</a></li>
+            <li><a href="#beginner" data-translate="nav.beginner">Noldan boshlash</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact" data-translate="nav.contact">Kontakt</a></li>
+      </ul>
+      <div class="language-switch">
+        <button class="lang-btn active" data-lang="uz">UZ</button>
+        <button class="lang-btn" data-lang="kr">KR</button>
+      </div>
+    </nav>
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <h1 data-translate="hero.title">Jeonbuk Koreys Tili Maktabiga Xushkelibsiz</h1>
+        <p data-translate="hero.subtitle">2020 yildan beri koreys tilini o'rgatish bo'yicha tajriba. Soulte Hangugo kitobi asosida TOPIK 1 va TOPIK 2 tayyorlash kurslari</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn hero-btn" data-translate="hero.contact">Biz bilan bog'laning</a>
+        </div>
+        <div class="features">
+          <span data-translate="hero.features.experienced">Tajribali o'qituvchilar</span>
+          <span data-translate="hero.features.quality">Sifatli videolar</span>
+          <span data-translate="hero.features.affordable">Arzon narxlar</span>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="Book lover-bro.png" alt="Koreys tili o'rganish">
+      </div>
+    </section>
+  </header>
+
+  <section class="about-section container" id="about">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 data-translate="about.title">Biz haqimizda</h2>
+        <p class="about-subtitle" data-translate="about.subtitle">2020-yilda tashkil etilgan zamonaviy koreys tili maktabi</p>
+        
+        <h3 data-translate="about.why.title">Nima uchun aynan biz?</h3>
+        <ul class="about-features">
+          <li data-translate="about.features.soule">✅ Soule Hangugo kitobidan professional darslar</li>
+          <li data-translate="about.features.topik">✅ TOPIK 1 va TOPIK 2 imtihonlariga tayyorlash</li>
+          <li data-translate="about.features.beginner">✅ Noldan boshlovchilar uchun maxsus dastur</li>
+          <li data-translate="about.features.online">✅ Online ZOOM orqali interaktiv darslar</li>
+          <li data-translate="about.features.certificate">✅ Kurs tugagach rasmiy sertifikat berish</li>
+        </ul>
+      </div>
+      
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-number">2020</div>
+          <div class="stat-label" data-translate="about.stats.founded">Tashkil etilgan yil</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">500+</div>
+          <div class="stat-label" data-translate="about.stats.students">Muvaffaqiyatli o'quvchilar</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">2</div>
+          <div class="stat-label" data-translate="about.stats.levels">TOPIK darajalari</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="courses-unified container" id="courses">
+    <h2 data-translate="courses.title">Bizning kurslarimiz</h2>
+    <p data-translate="courses.subtitle">Faqat online ZOOM ilovasi orqali darslar olib boriladi</p>
+
+    <div class="course-list">
+      <div class="course-card" id="topik1">
+        <div class="course-image">
+          <img src="1.png" alt="TOPIK 1 tayyorlash">
+        </div>
+        <h3 data-translate="courses.topik1.title">TOPIK 1 tayyorlash</h3>
+        <p class="course-audience" data-translate="courses.topik1.audience">Boshlang'ich va o'rta daraja uchun</p>
+        <ul class="course-features">
+          <li data-translate="courses.topik1.features.grammar">Asosiy grammatika</li>
+          <li data-translate="courses.topik1.features.vocabulary">So'z boyligi</li>
+          <li data-translate="courses.topik1.features.listening">Eshitish va o'qish</li>
+        </ul>
+        <a href="#" class="btn course-btn" onclick="openCourseModal('TOPIK 1 tayyorlash')" data-translate="courses.enroll">Kursga yozilish</a>
+      </div>
+      
+      <div class="course-card popular" id="topik2">
+        <div class="popular-badge" data-translate="courses.popular">Mashhur</div>
+        <div class="course-image">
+          <img src="2.png" alt="TOPIK 2 tayyorlash">
+        </div>
+        <h3 data-translate="courses.topik2.title">TOPIK 2 tayyorlash</h3>
+        <p class="course-audience" data-translate="courses.topik2.audience">O'rta va yuqori daraja uchun</p>
+        <ul class="course-features">
+          <li data-translate="courses.topik2.features.grammar">Murakkab grammatika</li>
+          <li data-translate="courses.topik2.features.writing">Yozish ko'nikmalari</li>
+          <li data-translate="courses.topik2.features.vocabulary">Professional lug'at</li>
+        </ul>
+        <a href="#" class="btn course-btn" onclick="openCourseModal('TOPIK 2 tayyorlash')" data-translate="courses.enroll">Kursga yozilish</a>
+      </div>
+      
+      <div class="course-card">
+        <div class="course-image">
+          <img src="3.png" alt="Noldan boshlash">
+        </div>
+        <h3 data-translate="courses.beginner.title">Noldan boshlash</h3>
+        <p class="course-audience" data-translate="courses.beginner.audience">Mutlaqo yangi boshlovchilar uchun</p>
+        <ul class="course-features">
+          <li data-translate="courses.beginner.features.alphabet">Koreya alifbosi</li>
+          <li data-translate="courses.beginner.features.phrases">Asosiy iboralar</li>
+          <li data-translate="courses.beginner.features.conversation">Kundalik suhbat</li>
+        </ul>
+        <a href="#" class="btn course-btn" onclick="openCourseModal('Noldan boshlash')" data-translate="courses.enroll">Kursga yozilish</a>
+      </div>
+      
+      <div class="course-card individual" id="individual">
+        <div class="individual-badge" data-translate="courses.individual.badge">Individual</div>
+        <div class="course-image">
+          <img src="4.png" alt="Individual darslar">
+        </div>
+        <h3 data-translate="courses.individual.title">Individual darslar</h3>
+        <p class="course-audience" data-translate="courses.individual.audience">Shaxsiy ehtiyojlar uchun maxsus dastur</p>
+        <ul class="course-features">
+          <li data-translate="courses.individual.features.plan">Shaxsiy reja</li>
+          <li data-translate="courses.individual.features.flexible">Moslashuvchan vaqt</li>
+          <li data-translate="courses.individual.features.approach">Individual yondashuv</li>
+        </ul>
+        <a href="#" class="btn course-btn" onclick="openCourseModal('Individual darslar')" data-translate="courses.enroll">Kursga yozilish</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="free-videos container" id="free-videos">
+    <h2 data-translate="videos.title">Bepul video darslar</h2>
+    <p data-translate="videos.subtitle">YouTube kanalimizdan eng yaxshi darslar</p>
+    <div class="video-list">
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/ClOoshuwvUI/maxresdefault.jpg" alt="TOPIK 1 Master Class">
+          <div class="play-button">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="video-info">
+          <h3 data-translate="videos.topik1.title">TOPIK 1 Master Class</h3>
+          <p data-translate="videos.topik1.description">Boshlang'ich daraja uchun to'liq kurs</p>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/dvALk2KFyi4/maxresdefault.jpg" alt="TOPIK 2 Master Class">
+          <div class="play-button">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="video-info">
+          <h3 data-translate="videos.topik2.title">TOPIK 2 Master Class</h3>
+          <p data-translate="videos.topik2.description">Yuqori daraja uchun professional tayyorlash</p>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/5plMHt19H2w/maxresdefault.jpg" alt="TOPIK daraja olish uchun qancha vaqt kerak?">
+          <div class="play-button">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="video-info">
+          <h3 data-translate="videos.time.title">TOPIK daraja olish uchun qancha vaqt kerak?</h3>
+          <p data-translate="videos.time.description">Foydali maslahatlar va yo'l xaritasi</p>
+        </div>
+      </div>
+    </div>
+    <div class="youtube-button-container">
+      <a href="https://www.youtube.com/@JEONBUK_Koreys_Tili_Maktabi" target="_blank" class="btn youtube-btn" data-translate="videos.subscribe">YouTube kanalimizga obuna bo'ling</a>
+    </div>
+  </section>
+
+  <section class="teachers container" id="teachers">
+    <h2 data-translate="teachers.title">Bizning ustozlarimiz</h2>
+    <p data-translate="teachers.subtitle">Tajribali va malakali o'qituvchilarimiz bilan koreys tilini samarali o'rganing</p>
+    <div class="teachers-list">
+      <div class="teacher-card" onclick="openTeacherModal('zafarjon')">
+        <img src="zafarbek.png" alt="ZAFARJON MIRZABOEV" class="teacher-img">
+        <h3>ZAFARJON MIRZABOEV</h3>
+      </div>
+      
+      <div class="teacher-card" onclick="openTeacherModal('kamronbek')">
+        <img src="kamronbek.png" alt="YO'LCHIYEV KAMRONBEK" class="teacher-img">
+        <h3>YO'LCHIYEV KAMRONBEK</h3>
+      </div>
+      
+      <div class="teacher-card" onclick="openTeacherModal('nurmuhamad')">
+        <img src="nurmuhammad.png" alt="TOHIROV NURMUHAMMAD" class="teacher-img">
+        <h3>TOHIROV NURMUHAMMAD</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials container">
+    <h2 data-translate="testimonials.title">O'quvchilarimizning fikrlari</h2>
+    <div class="testimonial-list">
+      <div class="testimonial-card">
+        <div class="client"><span data-translate="testimonials.aziza.name">Aziza Qodirova</span> <br><span data-translate="testimonials.aziza.location">Toshkent, O'zbekiston</span></div>
+        <p data-translate="testimonials.aziza.text">JEONBUK maktabida koreys tilini o'rganish mening hayotimni o'zgartirdi. Hozir TOPIK 2 darajasidaman!</p>
+      </div>
+      <div class="testimonial-card">
+        <div class="client"><span data-translate="testimonials.abdulla.name">Abdulla Ahmadov</span> <br><span data-translate="testimonials.abdulla.location">Samarqand, O'zbekiston</span></div>
+        <p data-translate="testimonials.abdulla.text">Tajribali o'qituvchilar va samarali metodika. 6 oyda TOPIK 1 imtihonini o'tdim!</p>
+      </div>
+      <div class="testimonial-card">
+        <div class="client"><span data-translate="testimonials.malika.name">Malika Yusupova</span> <br><span data-translate="testimonials.malika.location">Buxoro, O'zbekiston</span></div>
+        <p data-translate="testimonials.malika.text">Online kurslar juda qulay. Har qaerda o'qish imkoniyati. Rekomendatsiya qilaman!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="certificate-section">
+    <div class="container">
+      <div class="certificate-content">
+        <div class="certificate-text">
+          <h2 data-translate="certificate.title">Rasmiy sertifikat oling</h2>
+          <p data-translate="certificate.description">2020 yildan beri koreys tilini o'rgatish bo'yicha tajriba. noldan Soulte Hangugo kitobi asosida va TOPIK 1 va TOPIK 2 tayyorlash kurslari</p>
+        </div>
+        <div class="certificate-image">
+          <img src="certifikat.png" alt="Rasmiy sertifikat">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact container" id="contact">
+    <h2 data-translate="contact.title">Biz bilan bog'laning</h2>
+    <p data-translate="contact.subtitle">Savollaringiz bormi? Biz doimo yordam berishga tayyormiz!</p>
+    
+    <div class="contact-content">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon phone-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h4 data-translate="contact.phone.title">Telefon raqamlar</h4>
+            <p>+998 94 039 99 40</p>
+            <p>+998 93 672 07 67</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon telegram-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S18.627 0 12 0zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h4 data-translate="contact.telegram.title">Telegram adminlar</h4>
+            <div class="telegram-admins">
+              <a href="https://t.me/JEONBUK_KTM_ADMIN_2" target="_blank" class="telegram-admin-link">
+                @JEONBUK_KTM_ADMIN_2
+              </a>
+              <a href="https://t.me/JEONBUK_KTM_ADMIN" target="_blank" class="telegram-admin-link">
+                @JEONBUK_KTM_ADMIN
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h4 data-translate="contact.social.title">Ijtimoiy tarmoqlar</h4>
+            <div class="social-icons">
+              <a href="https://t.me/JEONBUK_KOREYS_TILI_MAKTABI" target="_blank" class="social-icon-link telegram-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.48.329-.913.489-1.302.481-.428-.008-1.252-.241-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.178.121.13.156.307.165.43-.001.138-.02.355-.031.478z"/>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/jeonbuk_koreys_tili_maktabi/" target="_blank" class="social-icon-link instagram-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/@JEONBUK_Koreys_Tili_Maktabi" target="_blank" class="social-icon-link youtube-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-container">
+        <div class="contact-form-card">
+          <h3 data-translate="contact.form.title">Tezkor aloqa</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="contactName" name="contactName" data-translate="contact.form.name" placeholder="Ismingiz" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="contactPhone" name="contactPhone" data-translate="contact.form.phone" placeholder="Telefon raqam" required>
+            </div>
+            <div class="form-group">
+              <input type="text" id="contactTelegram" name="contactTelegram" data-translate="contact.form.telegram" placeholder="Telegram username / 텔레그램 사용자명" required>
+            </div>
+            <div class="form-group">
+              <textarea id="contactMessage" name="contactMessage" data-translate="contact.form.message" placeholder="Xabaringiz" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn" data-translate="contact.form.send">Xabar yuborish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="container footer-flex">
+      <div class="footer-left">
+        <div class="logo">
+          <div class="logo-img">
+            <img src="логотип.png" alt="JEONBUK KTM" class="logo-image">
+          </div>
+          <span>JEONBUK <span class="logo-highlight">KTM</span></span>
+        </div>
+        <p class="footer-description" data-translate="footer.description">2020 yildan beri koreys tilini o'rgatish bo'yicha keng tajribaga ega maktab</p>
+        <div class="social">
+          <a href="https://t.me/JEONBUK_KOREYS_TILI_MAKTABI" target="_blank" title="Telegram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.48.329-.913.489-1.302.481-.428-.008-1.252-.241-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.178.121.13.156.307.165.43-.001.138-.02.355-.031.478z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/jeonbuk_koreys_tili_maktabi/" target="_blank" title="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/@JEONBUK_Koreys_Tili_Maktabi" target="_blank" title="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-right">
+            <div class="footer-nav">
+              <div class="footer-nav-section">
+                <h4 data-translate="footer.courses.title">Kurslar</h4>
+                <ul>
+                  <li><a href="#topik1" data-translate="nav.topik1">TOPIK 1</a></li>
+                  <li><a href="#topik2" data-translate="nav.topik2">TOPIK 2</a></li>
+                  <li><a href="#beginner" data-translate="nav.beginner">Noldan boshlash</a></li>
+                  <li><a href="#contact" data-translate="nav.contact">Biz bilan bog'laning</a></li>
+                </ul>
+              </div>
+              <div class="footer-nav-section">
+                <h4 data-translate="footer.about.title">Biz haqimizda</h4>
+                <ul>
+                  <li><a href="#about" data-translate="footer.about.history">Tarix</a></li>
+                  <li><a href="#teachers" data-translate="footer.about.teachers">Ustozlar</a></li>
+                  <li><a href="#courses" data-translate="footer.about.courses">Kurslar</a></li>
+                  <li><a href="#contact" data-translate="footer.about.contact">Aloqa</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Модальные окна -->
+      <div id="teacherModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeTeacherModal()">&times;</span>
+          <div id="modalContent"></div>
+        </div>
+      </div>
+
+      <div id="courseModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeCourseModal()">&times;</span>
+          <div class="course-modal-content">
+            <h2 data-translate="modal.course.title">Kursga yozilish</h2>
+            <form class="course-registration-form" id="courseRegistrationForm">
+              <div class="form-group">
+                <label for="fullName" data-translate="modal.course.fullName">Ism va familiya</label>
+                <input type="text" id="fullName" name="fullName" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phoneNumber" data-translate="modal.course.phone">Telefon raqam</label>
+                <input type="tel" id="phoneNumber" name="phoneNumber" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="telegramUsername" data-translate="modal.course.telegram">Telegram username</label>
+                <input type="text" id="telegramUsername" name="telegramUsername" placeholder="@username" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="location" data-translate="modal.course.location">Mamlakat va shahar</label>
+                <input type="text" id="location" name="location" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="previousStudy" data-translate="modal.course.previousStudy">Ilgari koreys tilini o'rgangan misiz?</label>
+                <select id="previousStudy" name="previousStudy" required>
+                  <option value="" data-translate="modal.course.select">Tanlang</option>
+                  <option value="yes" data-translate="modal.course.previousStudy.yes">Ha</option>
+                  <option value="no" data-translate="modal.course.previousStudy.no">Yo'q</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="currentLevel" data-translate="modal.course.currentLevel">Hozirgi til darajangiz</label>
+                <select id="currentLevel" name="currentLevel" required>
+                  <option value="" data-translate="modal.course.select">Tanlang</option>
+                  <option value="beginner" data-translate="modal.course.currentLevel.beginner">Boshlang'ich</option>
+                  <option value="intermediate" data-translate="modal.course.currentLevel.intermediate">O'rta</option>
+                  <option value="advanced" data-translate="modal.course.currentLevel.advanced">Yuqori</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="bookUsed" data-translate="modal.course.bookUsed">Qaysi kitobdan o'rgangan?</label>
+                <input type="text" id="bookUsed" name="bookUsed" data-translate="modal.course.bookUsed.placeholder" placeholder="Kitob nomi" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="courseType" data-translate="modal.course.courseType">Qaysi kursga yozilmoqchisiz?</label>
+                <select id="courseType" name="courseType" required>
+                  <option value="" data-translate="modal.course.select">Tanlang</option>
+                  <option value="topik1" data-translate="courses.topik1.title">TOPIK 1 tayyorlash</option>
+                  <option value="topik2" data-translate="courses.topik2.title">TOPIK 2 tayyorlash</option>
+                  <option value="beginner" data-translate="courses.beginner.title">Noldan boshlash</option>
+                  <option value="individual" data-translate="courses.individual.title">Individual darslar</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="additionalInfo" data-translate="modal.course.additionalInfo">Qo'shimcha ma'lumot</label>
+                <textarea id="additionalInfo" name="additionalInfo" data-translate="modal.course.additionalInfo.placeholder" placeholder="Kurs haqida savollaringiz yoki qo'shimcha ma'lumotlar" rows="4"></textarea>
+              </div>
+              
+              <button type="submit" class="btn" data-translate="modal.course.submit">Ro'yxatdan o'tish</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <script src="translations.js"></script>
+      <script src="script.js"></script>
+    </body>
+    </html>
